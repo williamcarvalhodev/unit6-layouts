@@ -3,36 +3,48 @@ body {
     margin: 0;
 }
 
-header,
-main,
-footer,
-section,
+header {
+    border: 2px solid #ccc;
+    padding: 30px;
+    margin: 10px;
+}
+
+main {
+    overflow: auto;
+    padding: 10px;
+}
+
 aside {
     border: 2px solid #ccc;
-    padding: 1rem;
-    margin: 1rem;
+    background-color: #eee;
+    float: left;
+    width: 33%;
+    height: 354px;
+    padding: 30px;
+    margin-top: 10px ;
 }
 
 section {
-    position: relative;
-    background-color: #f9f9f9;
-}
-
-aside {
-    position: relative;
-}
-
-aside h3 {
-    position: relative;
-    left: 10px;
+    border: 2px solid #ccc;
+    float: right;
+    width: 60%;
+    height: 140px;
+    padding: 30px;
+    margin-top: 10px;
 }
 
 nav ul {
     list-style: none;
-    padding: 0;
 }
 
 nav li {
     display: inline;
     margin-right: 1rem;
+}
+
+footer {
+    border: 2px solid #ccc;
+    padding: 30px;
+    margin: 10px;
+    clear: both;
 }
